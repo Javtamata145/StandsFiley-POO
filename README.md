@@ -1,4 +1,13 @@
-# LEER ARCHIVO md link_video
+# PD7 acompletar ejercicio de la PD6
+
+## Descripción PD7
+-Lo que pedía la PD7 era agregar uns lista de los que faltan por terminar sus pagos, con sus pagos correspondientes y otra lista que corresponda a los que ya terminaron sus pagos.
+
+-Lo que se implemento fueron dos sets, para que de esta forma se guarde en el primer set los usuarios y su pago que les hace falta por terminar, en el segundo set se guardan los que ya se completaron. Se implementó con sets para que al momento de imprimirse solo se tenga que usar un for each en cada set al llamarlos y de esta forma se representaría la lista, de igual manera con la facilidad con la que se agregan y remueven elementos en un set. Se tneía que fuera un set de pares pero al no haber pares en java se uso SimpleEntry, de esta forma, los dos valores que se ponen son <Reserva y pago>. De esta forma al ser las reservas únicas no se podrán repetir y sobreescribir un mismo valor. Esto se implementó en el la clase Registropagos en la carpeta de servicios.
+Al momento de sacar la lista es solo imprimirla con un for each, es por esta razon que se implementaron con sets las listas.
+Se agregó un usaurio al main para el momento de la impresión se pueda ver como se genera la tabla.
+
+-Además se corrigieron unos errores extra del programa, como quitar los imports que no se usaban en la clase ServicioPagos.
 
 # Demás entregas de PD en RAMAS
 

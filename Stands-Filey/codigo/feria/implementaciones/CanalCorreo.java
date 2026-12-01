@@ -6,6 +6,6 @@ import feria.modelo.Notificacion;
 public class CanalCorreo implements CanalNotificacion {
     @Override
     public void enviar(Notificacion n, String destino) {
-        System.out.println("[CORREO a " + destino + "] " + n.asunto + ": " + n.mensaje);
+        System.out.println("[CORREO a " + destino + "] " + n.getAsunto() + ": " + n.getMensaje());
     }
 }

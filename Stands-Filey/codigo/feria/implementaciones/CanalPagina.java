@@ -6,6 +6,6 @@ import feria.modelo.Notificacion;
 public class CanalPagina implements CanalNotificacion {
     @Override
     public void enviar(Notificacion n, String destino) {
-        System.out.println("[PÁGINA de usuario " + destino + "] " + n.asunto);
+        System.out.println("[PÁGINA de usuario " + destino + "] " + n.getAsunto());
     }
 }
