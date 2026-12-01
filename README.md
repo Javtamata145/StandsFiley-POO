@@ -1,5 +1,7 @@
 # LEER ARCHIVO md link_video
 
+# CADA PD se encuentra en la respectiva rama del repositorio
+
 # Sistema de Gestión de Stands de Feria
 
 ## Descripción
